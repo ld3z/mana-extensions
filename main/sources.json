@@ -1,0 +1,49 @@
+{
+  "repositoryName": "ldez's Sources",
+  "sources": [
+    {
+      "id": "moe.cubari",
+      "name": "Cubari",
+      "version": "1.0.0",
+      "description": "Proxy reader for Cubari.moe series, Imgur albums, Reddit galleries, and GitHub JSON.",
+      "website": "https://cubari.moe",
+      "rating": 1,
+      "supportedLanguages": [
+        "UNIVERSAL"
+      ],
+      "thumbnail": "https://cubari.moe/static/logo.png",
+      "developers": [
+        {
+          "name": "ldez",
+          "github": "https://github.com/ld3z/mana-extensions"
+        }
+      ],
+      "path": "Cubari",
+      "environment": "source",
+      "intents": 106955784,
+      "hash": "5256d58e5256d58e5256d58e5256d58e5256d58e5256d58e5256d58e5256d58e"
+    },
+    {
+      "id": "en.ldez.madokami",
+      "name": "Madokami",
+      "version": "1.0.0",
+      "description": "Madokami manga archive. Requires an account.",
+      "website": "https://manga.madokami.al",
+      "rating": 1,
+      "supportedLanguages": [
+        "en_US"
+      ],
+      "thumbnail": "https://manga.madokami.al/favicon.ico",
+      "developers": [
+        {
+          "name": "ldez",
+          "github": "https://github.com/ld3z/mana-extensions"
+        }
+      ],
+      "path": "Madokami",
+      "environment": "source",
+      "intents": 119538792,
+      "hash": "2f3ffef52f3ffef52f3ffef52f3ffef52f3ffef52f3ffef52f3ffef52f3ffef5"
+    }
+  ]
+}

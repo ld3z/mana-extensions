@@ -1,0 +1,36 @@
+{
+  "name": "mana-extensions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "mana-dev serve --watch",
+    "build": "mana-dev build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "mana": {
+    "src": "src/",
+    "out": "dist/",
+    "target": "es2020",
+    "minify": true,
+    "platform": "web",
+    "repositoryName": "ldez's Sources"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "dependencies": {
+    "@mana-app/dev": "^0.2.0",
+    "@mana-app/types": "^0.1.1",
+    "cheerio": "^1.2.0",
+    "typescript": "^7.0.2"
+  }
+}
